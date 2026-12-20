@@ -1,0 +1,27 @@
+# Keep personal documents and generated profiles out of git.
+**/assets/
+**/private/
+**/profiles/
+**/work/
+*.json
+*.jsonl
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.zip
+*.ttf
+*.otf
+*.npy
+*.npz
+*.log
+*.env
+.env*
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.ruff_cache/
+
+!tests/synthetic.png

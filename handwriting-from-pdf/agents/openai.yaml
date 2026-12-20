@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handwriting from PDF"
+  short_description: "从手写 PDF 建立个人笔迹库，校准笔画并排写英文和数学公式"
+  default_prompt: "请用 $handwriting-from-pdf 从我的矢量手写 PDF 中建库，检查笔画后生成一页手写样稿。"
